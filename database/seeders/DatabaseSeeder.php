@@ -19,6 +19,7 @@ class DatabaseSeeder extends Seeder
             Subject::create(['sigla' => 'INF310', 'nombre' => 'Programación III']),
             Subject::create(['sigla' => 'INF320', 'nombre' => 'Web II']),
             Subject::create(['sigla' => 'INF330', 'nombre' => 'Móvil I']),
+            Subject::create(['sigla' => 'OS100', 'nombre' => 'Sistemas Operativos']),
         ];
 
         // 2. Generar 10 estudiantes automáticamente
